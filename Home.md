@@ -26,13 +26,13 @@ Twingle wants to know all of Your Data, but time and energy are finite, so its p
 ## Components ##
 
   * [[Ontology]]
-  * [Database](Database.md)
-  * [Metadata API](MetadataAPI.md)
-  * [Data API](DataAPI.md)
-  * [Query Server](QueryServer.md)
-  * [Spider Server](SpiderServer.md)
-  * [HTTP Client](HTTPClient.md)
+  * [[Database]]
+  * [[Metadata API|MetadataAPI]]
+  * [[Data API|DataAPI]]
+  * [[Query Server|QueryServer]]
+  * [[Spider Server|SpiderServer]]
+  * [[HTTP Client|HTTPClient]]
 
 ## Architecture ##
 
-![http://twingle.googlecode.com/svn/wiki/twingarch.png](http://twingle.googlecode.com/svn/wiki/twingarch.png)
+![Architecture diagram](twingarch.png)
