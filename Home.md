@@ -25,7 +25,7 @@ Twingle wants to know all of Your Data, but time and energy are finite, so its p
 
 ## Components ##
 
-  * [Ontology](Ontology.md)
+  * [[Ontology|Ontology.md]]
   * [Database](Database.md)
   * [Metadata API](MetadataAPI.md)
   * [Data API](DataAPI.md)
