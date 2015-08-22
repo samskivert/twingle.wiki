@@ -1,12 +1,14 @@
-You are here: [Twingle](http://code.google.com/p/twingle/) - [Overview](Overview.md) - Database
+You are here: [Twingle] - [[Home]] - Database
 
 ## Database ##
 
-Twingle has a lot of data to keep track of and it needs a flexible and fast database to accomplish its goals.
+Twingle has a lot of data to keep track of and it needs a flexible and fast database to accomplish
+its goals.
 
 ## Database Objects ##
 
-The Twingle database is a single collection of database objects. Any database object can have any number of attributes and attributes are automatically indexed.
+The Twingle database is a single collection of database objects. Any database object can have any
+number of attributes and attributes are automatically indexed.
 
 ### Attributes ###
 
@@ -17,13 +19,19 @@ Attributes come in four types:
   * _blob_ - non-indexed unstructured bytes that are just kept around and made available for retrieval when needed
   * _time_ - a timestamp (milliseconds since the epoch) // paulp says: my sources tell me joda time is the way
 
-Attributes can be required single-value, optional single-value, or optional lists.  (Required list?) Attributes are properly typed, so they will always return T, Option[T](T.md), or List[T](T.md).
+Attributes can be required single-value, optional single-value, or optional lists. (Required list?)
+Attributes are properly typed, so they will always return T, Option[T](T.md), or List[T](T.md).
 
-TODO: is the list ordered? A: If there are use cases for both ordered and unordered list, it'd be easy enough to add an OrderedList[T](T.md) with extra requirements for insertion/deletion etc.  I'd wait for it to come up.
+TODO: is the list ordered? A: If there are use cases for both ordered and unordered list, it'd be
+easy enough to add an OrderedList[T](T.md) with extra requirements for insertion/deletion etc. I'd
+wait for it to come up.
 
 ### Queries ###
 
-Queries are done using a small number of operations. The following is not a syntax for a specialized query language. What sort of anti-social maniac would foist something like that on the world? Twingle is civilized and uses a query API that does not exclude the compiler from the development process. The following is just explanatory documentation:
+Queries are done using a small number of operations. The following is not a syntax for a
+specialized query language. What sort of anti-social maniac would foist something like that on the
+world? Twingle is civilized and uses a query API that does not exclude the compiler from the
+development process. The following is just explanatory documentation:
 
   * `attribute = value` - returns all objects for which `attribute` contains a value that is equal to the specified value
   * `attribute in (value, value, ...)` - returns all objects for which `attribute` contains any value that is equal to any of the values in the supplied list (clever monkeys will observe that this is just syntactic sugar for using the first query operation in conjuction with a bunch of `or` operations; Twingle likes sugar)
@@ -33,17 +41,26 @@ Queries are done using a small number of operations. The following is not a synt
 
 ### Inserts and Updates ###
 
-Inserts and updates are straightforward. It is possible to insert a new object into the database and be informed of said objects newly assigned id. It is also possible to update any attribute (or set of attributes) for an object, and the id attribute is always used to identify the object to be updated.
+Inserts and updates are straightforward. It is possible to insert a new object into the database
+and be informed of said objects newly assigned id. It is also possible to update any attribute (or
+set of attributes) for an object, and the id attribute is always used to identify the object to be
+updated.
 
 ### Technical Notes ###
 
-The database is responsible for thread safety and locking. Twingle will have many threads accessing the database in parallel (doing inserts and lookups), and the database will handle locking as efficiently as it can.  @p: Actors.
+The database is responsible for thread safety and locking. Twingle will have many threads accessing
+the database in parallel (doing inserts and lookups), and the database will handle locking as
+efficiently as it can. @p: Actors.
 
 ### Database API ###
 
-The Database provides a Scala object model that allows for simple lookups and insertions as well as more complex queries.  (paulp: here's a little trait hierarchy I just cooked up, as much to demo type parameters and abstract type members as anything else.  It does seem to do what it advertises, but I stopped before going too far.  I'm kind of fuzzy on the right placement of some data, i.e. Attribute vs. DatabaseObject vs. PersonOrWhatever.)
+The Database provides a Scala object model that allows for simple lookups and insertions as well as
+more complex queries. (paulp: here's a little trait hierarchy I just cooked up, as much to demo
+type parameters and abstract type members as anything else. It does seem to do what it advertises,
+but I stopped before going too far. I'm kind of fuzzy on the right placement of some data, i.e.
+Attribute vs. DatabaseObject vs. PersonOrWhatever.)
 
-```
+```scala
 abstract trait Attribute[T] {
   type Container
   def data : Container
@@ -115,9 +132,9 @@ class Database {
 }
 ```
 
-It also supports the definition of [Ontology](Ontology.md) objects which simplify and clarify the code.
+It also supports the definition of [[Ontology]] objects which simplify and clarify the code.
 
-```
+```scala
 class Person extends DatabaseObject {
   /** This person's primary name. */
   def name () :String = attr(Text, "name") | "<unknown>"
@@ -129,3 +146,5 @@ class Person extends DatabaseObject {
   def addresses () :List[Text] = attr(Text, "addresses")
 }
 ```
+
+[Twingle]: https://github.com/samskivert/twingle/

@@ -1,14 +1,16 @@
-You are here: [Twingle](http://code.google.com/p/twingle/) - [Overview](Overview.md) - Data API
+You are here: [Twingle] - [[Home]] - Data API
 
 ## Data API ##
 
-The data API is the main way to access Your Data. In includes two major components: adding data (injection) and retrieving data (querying).
+The data API is the main way to access Your Data. In includes two major components: adding data
+(injection) and retrieving data (querying).
 
 ## Ontology Classes ##
 
-The Twingle data API contains classes that represent entities in its [Ontology](Ontology.md) which are built from [Database](Database.md) primitives.
+The Twingle data API contains classes that represent entities in its [[Ontology]] which are built
+from [[Database]] primitives.
 
-```
+```scala
 // syntactically, you can say class Foo extends Bar when Bar is a trait, but
 // for clarity about the traitfulness of D.O. I write class Foo extends AnyRef with Bar
 // which is what the former expands to.
@@ -54,10 +56,13 @@ class Conversation extends AnyRef with DatabaseObject {
 
 ## Injection API ##
 
-The injection API relies on the caller to have done the work of parsing the source data into objects from Twingle's ObjectModel. However, nothing ...
+The injection API relies on the caller to have done the work of parsing the source data into
+objects from Twingle's ObjectModel. However, nothing ...
 
 TBD
 
 ## Query API ##
 
 TBD
+
+[Twingle]: https://github.com/samskivert/twingle/

@@ -1,4 +1,4 @@
-You are here: [Twingle](http://code.google.com/p/twingle/) - Overview
+You are here: [Twingle] - Home
 
 ## Overview ##
 
@@ -36,3 +36,5 @@ Twingle wants to know all of Your Data, but time and energy are finite, so its p
 ## Architecture ##
 
 ![Architecture diagram](twingarch.png)
+
+[Twingle]: https://github.com/samskivert/twingle/

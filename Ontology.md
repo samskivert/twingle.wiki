@@ -1,8 +1,10 @@
-You are here: [Twingle](http://code.google.com/p/twingle/) - [Overview](Overview.md) - Ontology
+You are here: [Twingle] - [[Home]] - Ontology
 
 ## Ontology ##
 
-Twingle shoehorns the world of your data into a simple, but flexible ontology (set of concepts and their relations). Yes your data is precious and unique, but computers need structure. We bow to the almighty algorithm.
+Twingle shoehorns the world of your data into a simple, but flexible ontology (set of concepts and
+their relations). Yes your data is precious and unique, but computers need structure. We bow to the
+almighty algorithm.
 
 ## Person ##
 
@@ -18,11 +20,18 @@ Just what you might think: a person.
   * twitter\_id
   * IM usernames of all shapes and sizes
 
-Twingle tries to be smart about identifying the people in your life. When it discovers people in your data, it tries to figure out whether it already knows about those people and should expand its understanding of them by adding to their data, or whether it should celebrate the discovery of a brand new intelligent entity. Sometimes it will make mistakes and you'll be able to show Twingle the error of its ways.
+Twingle tries to be smart about identifying the people in your life. When it discovers people in
+your data, it tries to figure out whether it already knows about those people and should expand its
+understanding of them by adding to their data, or whether it should celebrate the discovery of a
+brand new intelligent entity. Sometimes it will make mistakes and you'll be able to show Twingle
+the error of its ways.
 
 ## Document ##
 
-A document is a glorified bag of bytes. It might not even be a document (that's one great thing about being a computer scientist, you can totally misuse words), it might be an image or an audio file or a small virus infected program sent to you in an email attachment (though we won't keep the viral part around).
+A document is a glorified bag of bytes. It might not even be a document (that's one great thing
+about being a computer scientist, you can totally misuse words), it might be an image or an audio
+file or a small virus infected program sent to you in an email attachment (though we won't keep the
+viral part around).
 
 **Attributes**
 
@@ -35,7 +44,9 @@ A document is a glorified bag of bytes. It might not even be a document (that's 
 
 ## Message ##
 
-A message represents the output of a Person that most likely originated as an attempt at communication. It may also just be a cry for attention. Twingle does not judge. Message extends Document and adds an all important author as well as some other useful things.
+A message represents the output of a Person that most likely originated as an attempt at
+communication. It may also just be a cry for attention. Twingle does not judge. Message extends
+Document and adds an all important author as well as some other useful things.
 
 **Attributes**
 
@@ -46,8 +57,12 @@ A message represents the output of a Person that most likely originated as an at
 
 ## Conversation ##
 
-A Conversation is a series of Messages that are related. Aside from manifestos and unrequited love letters, most communication involves a bit of back and forth between People. Twingle understands this basic aspect of human nature.
+A Conversation is a series of Messages that are related. Aside from manifestos and unrequited love
+letters, most communication involves a bit of back and forth between People. Twingle understands
+this basic aspect of human nature.
 
 **Attributes**
 
   * subject - the subject of the first message in this conversation
+
+[Twingle]: https://github.com/samskivert/twingle/
